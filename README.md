@@ -1,0 +1,1 @@
+# akyznpz.github.io
